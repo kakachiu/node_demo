@@ -123,4 +123,4 @@ const serverFn = (req, res) => {
   }
 };
 const server = http.createServer(serverFn);
-server.listen(8080);
+server.listen(process.env.PORT || 8080);
